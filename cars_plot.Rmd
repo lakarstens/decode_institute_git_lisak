@@ -1,0 +1,25 @@
+---
+title: "cars_plot"
+author: "Lisa Karstens"
+date: "2026-07-20"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Example
+
+```{r cars}
+library(ggplot2)
+
+data(mtcars)
+
+ggplot(mtcars, aes(x=factor(cyl))) +
+  geom_bar() +
+  xlab("Number of Cylinders") +
+  ylab("Frequency")
+
+```
+
