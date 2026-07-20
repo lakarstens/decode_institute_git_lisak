@@ -16,10 +16,9 @@ library(ggplot2)
 
 data(mtcars)
 
-ggplot(mtcars, aes(x=factor(cyl))) +
-  geom_bar() +
-  xlab("Number of Cylinders") +
-  ylab("Frequency")
+ggplot(mtcars, aes(x=factor(cyl), fill=(factor(cyl)))) +
+    geom_bar() +
+    xlab("Number of Cylinders")
 
 ```
 
